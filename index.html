@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicholas Gover | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hi, I'm <a id="top" href="index.html">Nicholas Gover</a></h1>
+  <h3 class="nav">
+    <a href="index.html">home</a> |
+    <a href="projects.html">projects</a> |
+    <a href="talks.html">talks</a>
+  </h3>
+  <hr>
+
+  <p>
+    Hello! My name is Nicholas Gover. I'm a fourth year computer science student
+    at The University of Texas at Dallas. I am the current president of the UTD
+    Computer Security Group and a member of the Syssec lab, where I work on
+    system provenance research. With the Computer Security Group, I give regular talks,
+    compete in CTF competitions, and design CTF challenges and lessons.
+  </p>
+  <p>
+    Outside of computer science, I am an avid enjoyer of music. I play the french horn,
+    trumpet, and bass guitar, and am a member of the UTD Pep Band, Brass Ensemble,
+    and Anime Orchestra Ensemble. I also enjoy listening to music, and maintain a small
+    collection of CDs and vinyl. I also enjoy tea (I am the vice president of UTeaD Tea and
+    Coffee Club), video games, and anime.
+  </p>
+
+  <h2>Interests</h2>
+  <ul class="columns">
+    <li>Cybersecurity</li>
+    <li>Music</li>
+    <li>Tea</li>
+    <li>Video Games</li>
+    <li>Programming</li>
+    <li>Anime</li>
+  </ul>
+
+  <h2 id="projects">Projects</h2>
+  <ul>
+    <li><a target="_blank" rel="noreferrer" href="https://provcollector.syssec.org/">ProvCollector</a> <i>Information collection pipeline for system provenance</i></li>
+    <li><a target="_blank" rel="noreferrer" href="https://github.com/2elli/nktables">nktables</a> <i>A compiler that translates NetKAT into nftables</i></li>
+  </ul>
+
+  <h2 id="contact">Contact</h2>
+  <ul>
+    <li>GitHub: <a href="https://github.com/ngover05">@ngover05</a></li>
+    <li>Email: <a id="email">reveal</a></li>
+    <li>Linkedin: <a href="#">Nicholas Gover</a></li>
+  </ul>
+
+  <h2>Fun Links</h2>
+  <ul>
+    <li>Discogs: <a target="_blank" rel="noreferrer" href="https://www.discogs.com/user/apriciti_">apriciti_</a></li>
+    <li>last.fm: <a target="_blank" rel="noreferrer" href="https://www.last.fm/user/Forgmuncher25">Forgmuncher25</a></li>
+    <li>RYM: <a target="_blank" rel="noreferrer" href="https://rateyourmusic.com/~Apriciti_">Apriciti_</a></li>
+  </ul>
+
+  <hr>
+  <footer>
+  </footer>
+  <script>
+    const address = atob('bmljaG9sYXNnb3Zlcjk5QGdtYWlsLmNvbQ==')
+    document.getElementById('email').addEventListener('click', ({ target }) => {
+      target.outerHTML = `<a href="mailto:${address}">${address}</a>`
+    })
+  </script>
+</body>
+</html>
